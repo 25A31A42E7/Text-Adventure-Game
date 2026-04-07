@@ -1,0 +1,3 @@
+bstract: Text Adventure Game
+
+This text adventure game is an interactive storytelling experience where players navigate a richly described world using text commands. Set in a mysterious and immersive environment, the game challenges players to explore locations, solve puzzles, and make decisions that influence the storyline. Players interact with the game by typing commands such as “go north,” “examine object,” or “take item,” allowing for dynamic engagement and multiple possible outcomes. The narrative unfolds based on player choices, encouraging exploration, critical thinking, and creativity. With branching paths and hidden secrets, the game offers replayability and a personalized adventure for each player.  
